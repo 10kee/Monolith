@@ -4,12 +4,14 @@
   # isVisibleLanguage: true /* Monolith: This has been killed */
   chatPrefix: ash # Mono
   speech:
-    color: "#dda552" # mono edit - Unique from freespeak/asher. 91c756
-    fontId: Nurkholis # mono -> Persian Larp
+    color: "#DD8752" # Mono - Unique from freespeak/asher. 91c756
+    fontId: Mukadimah
+    fontSize: 12
+    obfuscationFont: true
   obfuscation:
     !type:SyllableObfuscation
     minSyllables: 1
-    maxSyllables: 3
+    maxSyllables: 2
     replacement:
       - a
       - aan

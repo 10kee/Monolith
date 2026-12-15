@@ -5,3 +5,11 @@
 - type: font
   id: Scratch
   path: /Fonts/_Mono/Scratch.ttf
+
+- type: font
+  id: Mukadimah
+  path: /Fonts/_Mono/Mukadimah.ttf
+
+- type: font
+  id: NotoSansArabic
+  path: /Fonts/_Mono/NotoSansArabic-Regular.ttf
