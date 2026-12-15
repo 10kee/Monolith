@@ -4,7 +4,7 @@
   # isVisibleLanguage: true /* Monolith: This has been killed */
   chatPrefix: ash # Mono
   speech:
-    color: "#91c756" # mono edit - Unique from freespeak/asher.
+    color: "#dda552" # mono edit - Unique from freespeak/asher. 91c756
     fontId: Nurkholis # mono -> Persian Larp
   obfuscation:
     !type:SyllableObfuscation
